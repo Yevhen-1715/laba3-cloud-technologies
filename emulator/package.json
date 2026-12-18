@@ -1,0 +1,12 @@
+{
+  "name": "iot-emulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.2" },
+  "scripts": {
+    "start": "node src/index.js",
+    "receiver": "node src/local-receiver.js",
+    "send-invalid": "node src/send-invalid.js"
+  }
+}

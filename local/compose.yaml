@@ -1,0 +1,13 @@
+# Залежності локального стенда. Це лише для перевірки без хмари, у здачі працює AWS.
+name: iot-lab3-local
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: telemetry
+      POSTGRES_PASSWORD: local
+      POSTGRES_DB: telemetry
+    ports: ["127.0.0.1:55432:5432"]
+  aws: # емулятор SQS, DynamoDB і S3
+    image: motoserver/moto:latest
+    ports: ["127.0.0.1:55000:5000"]

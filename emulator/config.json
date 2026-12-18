@@ -1,0 +1,37 @@
+{
+  "durationSeconds": 300,
+  "statsIntervalSeconds": 5,
+  "spikeProbability": 0.003,
+  "sensors": [
+    {
+      "id": "temp-24",
+      "type": "temperature",
+      "unit": "C",
+      "intervalMs": 50,
+      "location": { "lat": 49.8355, "lon": 24.0144 },
+      "start": 21, "min": 15, "max": 30, "step": 0.1, "spike": 12
+    },
+    {
+      "id": "hum-24",
+      "type": "humidity",
+      "unit": "%",
+      "intervalMs": 75,
+      "location": { "lat": 49.8361, "lon": 24.0151 },
+      "start": 45, "min": 25, "max": 70, "step": 0.3, "spike": 25
+    },
+    {
+      "id": "lux-24",
+      "type": "illuminance",
+      "unit": "lx",
+      "intervalMs": 100,
+      "location": { "lat": 49.8349, "lon": 24.0137 },
+      "start": 400, "min": 100, "max": 900, "step": 8, "spike": 60000
+    }
+  ],
+  "camera": {
+    "enabled": true,
+    "id": "cam-24",
+    "intervalMs": 15000,
+    "location": { "lat": 49.8358, "lon": 24.0148 }
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+functions/dist/
+.env
+*.log
+
+# Terraform: у state лежать паролі та ключ API
+terraform/.terraform/
+terraform/build/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+!terraform.tfvars.example
+out.json
